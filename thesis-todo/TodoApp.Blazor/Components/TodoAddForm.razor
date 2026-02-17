@@ -1,0 +1,46 @@
+﻿@using TodoApp.Blazor.Models
+@using System.ComponentModel.DataAnnotations
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h2 class="h5">Dodaj zadanie</h2>
+
+        @if (!string.IsNullOrWhiteSpace(Error))
+        {
+            <div class="alert alert-danger py-2">@Error</div>
+        }
+
+        <EditForm Model="Model" OnValidSubmit="HandleValidSubmit">
+            <DataAnnotationsValidator />
+            <ValidationSummary class="text-danger small" />
+
+            <div class="mb-2">
+                <label class="form-label">Tytuł</label>
+                <InputText class="form-control" @bind-Value="Model.Title" />
+                <ValidationMessage For="@(() => Model.Title)" class="text-danger small" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Opis (opcjonalnie)</label>
+                <InputTextArea class="form-control" rows="3" @bind-Value="Model.Description" />
+                <ValidationMessage For="@(() => Model.Description)" class="text-danger small" />
+            </div>
+
+            <button class="btn btn-primary w-100" type="submit" disabled="@Disabled">
+                Dodaj
+            </button>
+        </EditForm>
+    </div>
+</div>
+
+@code {
+    [Parameter] public bool Disabled { get; set; }
+    [Parameter] public string? Error { get; set; }
+
+    [Parameter, EditorRequired] public CreateTodoItemDto Model { get; set; } = new();
+
+    [Parameter, EditorRequired] public EventCallback OnAdd { get; set; }
+
+    private async Task HandleValidSubmit()
+        => await OnAdd.InvokeAsync();
+}

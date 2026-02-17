@@ -1,0 +1,32 @@
+<div class="card shadow-sm">
+  <div class="card-body">
+    <div class="d-flex align-items-center justify-content-between mb-2">
+      <h2 class="h5 mb-0">Lista zadań</h2>
+      <div *ngIf="loading" class="spinner-border spinner-border-sm" role="status"></div>
+    </div>
+
+    <div *ngIf="items.length === 0 && !loading" class="alert alert-info mb-0">
+      Brak zadań. Dodaj pierwsze 🙂
+    </div>
+
+    <div *ngIf="items.length > 0" class="list-group">
+      <div class="list-group-item d-flex align-items-center justify-content-between" *ngFor="let item of items">
+        <div class="d-flex align-items-center gap-2">
+          <input class="form-check-input mt-0" type="checkbox" [checked]="item.isDone" (change)="toggle.emit(item.id)" />
+
+          <div>
+            <div [class.text-decoration-line-through]="item.isDone" [class.text-muted]="item.isDone">
+              {{ item.title }}
+            </div>
+            <div *ngIf="item.description" class="small text-muted">{{ item.description }}</div>
+          </div>
+        </div>
+
+        <div class="d-flex gap-2">
+          <button class="btn btn-outline-primary btn-sm" (click)="edit.emit(item)" [disabled]="loading">Edytuj</button>
+          <button class="btn btn-outline-danger btn-sm" (click)="delete.emit(item.id)" [disabled]="loading">Usuń</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

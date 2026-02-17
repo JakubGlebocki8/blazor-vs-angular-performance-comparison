@@ -1,0 +1,60 @@
+Date : 2026-02-11 09:47:43
+Directory : c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app
+Total : 25 files,  487 codes, 1 comments, 123 blanks, all 611 lines
+
+Languages
++------------+------------+------------+------------+------------+------------+
+| language   | files      | code       | comment    | blank      | total      |
++------------+------------+------------+------------+------------+------------+
+| TypeScript |         15 |        357 |          0 |         93 |        450 |
+| HTML       |          5 |        130 |          1 |         25 |        156 |
+| PostCSS    |          5 |          0 |          0 |          5 |          5 |
++------------+------------+------------+------------+------------+------------+
+
+Directories
++-------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                                    | files      | code       | comment    | blank      | total      |
++-------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                                       |         25 |        487 |          1 |        123 |        611 |
+| . (Files)                                                                                                               |          6 |         61 |          0 |         14 |         75 |
+| components                                                                                                              |         12 |        181 |          0 |         47 |        228 |
+| components\todo-add-form                                                                                                |          4 |         73 |          0 |         19 |         92 |
+| components\todo-list                                                                                                    |          4 |         62 |          0 |         15 |         77 |
+| components\todo-stats                                                                                                   |          4 |         46 |          0 |         13 |         59 |
+| models                                                                                                                  |          1 |         15 |          0 |          3 |         18 |
+| pages                                                                                                                   |          4 |        194 |          1 |         46 |        241 |
+| pages\todo                                                                                                              |          4 |        194 |          1 |         46 |        241 |
+| services                                                                                                                |          2 |         36 |          0 |         13 |         49 |
++-------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| filename                                                                                                                | language   | code       | comment    | blank      | total      |
++-------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\app.component.css                                        | PostCSS    |          0 |          0 |          1 |          1 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\app.component.html                                       | HTML       |          9 |          0 |          2 |         11 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\app.component.spec.ts                                    | TypeScript |         25 |          0 |          5 |         30 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\app.component.ts                                         | TypeScript |         11 |          0 |          2 |         13 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\app.config.ts                                            | TypeScript |         10 |          0 |          2 |         12 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\app.routes.ts                                            | TypeScript |          6 |          0 |          2 |          8 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-add-form\todo-add-form.component.css     | PostCSS    |          0 |          0 |          1 |          1 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-add-form\todo-add-form.component.html    | HTML       |         21 |          0 |          5 |         26 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-add-form\todo-add-form.component.spec.ts | TypeScript |         18 |          0 |          6 |         24 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-add-form\todo-add-form.component.ts      | TypeScript |         34 |          0 |          7 |         41 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-list\todo-list.component.css             | PostCSS    |          0 |          0 |          1 |          1 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-list\todo-list.component.html            | HTML       |         28 |          0 |          5 |         33 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-list\todo-list.component.spec.ts         | TypeScript |         18 |          0 |          6 |         24 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-list\todo-list.component.ts              | TypeScript |         16 |          0 |          3 |         19 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-stats\todo-stats.component.css           | PostCSS    |          0 |          0 |          1 |          1 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-stats\todo-stats.component.html          | HTML       |          9 |          0 |          1 |         10 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-stats\todo-stats.component.spec.ts       | TypeScript |         18 |          0 |          6 |         24 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\components\todo-stats\todo-stats.component.ts            | TypeScript |         19 |          0 |          5 |         24 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\models\todo.models.ts                                    | TypeScript |         15 |          0 |          3 |         18 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\pages\todo\todo.component.css                            | PostCSS    |          0 |          0 |          1 |          1 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\pages\todo\todo.component.html                           | HTML       |         63 |          1 |         12 |         76 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\pages\todo\todo.component.spec.ts                        | TypeScript |         18 |          0 |          6 |         24 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\pages\todo\todo.component.ts                             | TypeScript |        113 |          0 |         27 |        140 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\services\todo-api.service.spec.ts                        | TypeScript |         12 |          0 |          5 |         17 |
+| c:\Users\glebo\Desktop\TodoApp.Angular\todoapp-angular\src\app\services\todo-api.service.ts                             | TypeScript |         24 |          0 |          8 |         32 |
+| Total                                                                                                                   |            |        487 |          1 |        123 |        611 |
++-------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+

@@ -1,0 +1,273 @@
+﻿@page "/"
+@using TodoApp.Blazor.Models
+@using TodoApp.Blazor.Components
+@inject TodoApp.Blazor.Services.TodoApiService Api
+@inject IJSRuntime JS
+
+<div class="d-flex align-items-center justify-content-between mb-3">
+    <h1 class="h3 mb-0">ToDo</h1>
+
+    <div class="d-flex gap-2">
+        <button class="btn btn-outline-secondary" @onclick="LoadAsync" disabled="@_loading">
+            Odśwież
+        </button>
+    </div>
+</div>
+
+<div class="row g-3">
+    <div class="col-12 col-lg-4">
+        <TodoAddForm Model="_create" Disabled="_loading" Error="@_error" OnAdd="CreateAsync" />
+
+        <div class="mt-3">
+            <TodoStats Items="_items" />
+        </div>
+    </div>
+
+    <div class="col-12 col-lg-8">
+        <div class="d-flex align-items-center justify-content-between mb-2">
+            <div class="btn-group">
+                <button class="btn btn-outline-secondary @( _filter == TodoFilter.All ? "active" : "" )"
+                        @onclick="() => _filter = TodoFilter.All">
+                    Wszystkie
+                </button>
+                <button class="btn btn-outline-secondary @( _filter == TodoFilter.Active ? "active" : "" )"
+                        @onclick="() => _filter = TodoFilter.Active">
+                    Do zrobienia
+                </button>
+                <button class="btn btn-outline-secondary @( _filter == TodoFilter.Done ? "active" : "" )"
+                        @onclick="() => _filter = TodoFilter.Done">
+                    Zrobione
+                </button>
+            </div>
+
+            @if (_loading)
+            {
+                <div class="spinner-border spinner-border-sm" role="status"></div>
+            }
+        </div>
+
+        <TodoList Items="@(FilteredItems.ToList())"
+                  Loading="_loading"
+                  OnToggle="ToggleAsync"
+                  OnDelete="ConfirmDeleteAsync"
+                  OnEdit="OpenEdit" />
+    </div>
+</div>
+
+@if (_editOpen)
+{
+    <div class="modal fade show d-block" tabindex="-1" style="background: rgba(0,0,0,.5);">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Edycja zadania</h5>
+                    <button type="button" class="btn-close" @onclick="CloseEdit"></button>
+                </div>
+
+                <div class="modal-body">
+                    @if (!string.IsNullOrWhiteSpace(_editError))
+                    {
+                        <div class="alert alert-danger py-2">@_editError</div>
+                    }
+
+                    <EditForm Model="_editModel" OnValidSubmit="SaveEditAsync">
+                        <DataAnnotationsValidator />
+                        <ValidationSummary class="text-danger small" />
+
+                        <div class="mb-2">
+                            <label class="form-label">Tytuł</label>
+                            <InputText class="form-control" @bind-Value="_editModel.Title" />
+                            <ValidationMessage For="@(() => _editModel.Title)" class="text-danger small" />
+                        </div>
+
+                        <div class="mb-2">
+                            <label class="form-label">Opis</label>
+                            <InputTextArea class="form-control" rows="3" @bind-Value="_editModel.Description" />
+                            <ValidationMessage For="@(() => _editModel.Description)" class="text-danger small" />
+                        </div>
+
+                        <div class="form-check mb-3">
+                            <InputCheckbox class="form-check-input" @bind-Value="_editModel.IsDone" />
+                            <label class="form-check-label">Zrobione</label>
+                        </div>
+
+                        <div class="d-flex justify-content-end gap-2">
+                            <button type="button" class="btn btn-outline-secondary" @onclick="CloseEdit" disabled="@_loading">
+                                Anuluj
+                            </button>
+                            <button type="submit" class="btn btn-primary" disabled="@_loading">
+                                Zapisz
+                            </button>
+                        </div>
+                    </EditForm>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    private enum TodoFilter { All, Active, Done }
+
+    private readonly List<TodoItemDto> _items = new();
+
+    private CreateTodoItemDto _create = new();
+    private bool _loading;
+    private string? _error;
+
+    private TodoFilter _filter = TodoFilter.All;
+
+    private bool _editOpen;
+    private int _editId;
+    private UpdateTodoItemDto _editModel = new();
+    private string? _editError;
+
+    private IEnumerable<TodoItemDto> FilteredItems =>
+        _filter switch
+        {
+            TodoFilter.Active => _items.Where(x => !x.IsDone),
+            TodoFilter.Done => _items.Where(x => x.IsDone),
+            _ => _items
+        };
+
+    protected override async Task OnInitializedAsync()
+        => await LoadAsync();
+
+    private async Task LoadAsync()
+    {
+        _error = null;
+        _loading = true;
+
+        try
+        {
+            var items = await Api.GetAllAsync();
+            _items.Clear();
+            _items.AddRange(items);
+        }
+        catch
+        {
+            _error = "Nie udało się pobrać danych z API.";
+        }
+        finally
+        {
+            _loading = false;
+        }
+    }
+
+    private async Task CreateAsync()
+    {
+        _error = null;
+        _loading = true;
+
+        try
+        {
+            _create.Title = (_create.Title ?? "").Trim();
+            await Api.CreateAsync(_create);
+
+            _create = new();
+            await LoadAsync();
+        }
+        catch
+        {
+            _error = "Nie udało się dodać zadania.";
+        }
+        finally
+        {
+            _loading = false;
+        }
+    }
+
+    private async Task ToggleAsync(int id)
+    {
+        _error = null;
+        _loading = true;
+
+        try
+        {
+            await Api.ToggleAsync(id);
+            await LoadAsync();
+        }
+        catch
+        {
+            _error = "Nie udało się zmienić statusu zadania.";
+        }
+        finally
+        {
+            _loading = false;
+        }
+    }
+
+    private async Task ConfirmDeleteAsync(int id)
+    {
+        var ok = await JS.InvokeAsync<bool>("confirm", "Czy na pewno usunąć zadanie?");
+        if (!ok) return;
+
+        await DeleteAsync(id);
+    }
+
+    private async Task DeleteAsync(int id)
+    {
+        _error = null;
+        _loading = true;
+
+        try
+        {
+            await Api.DeleteAsync(id);
+            await LoadAsync();
+        }
+        catch
+        {
+            _error = "Nie udało się usunąć zadania.";
+        }
+        finally
+        {
+            _loading = false;
+        }
+    }
+
+    private void OpenEdit(TodoItemDto item)
+    {
+        _editError = null;
+        _editId = item.Id;
+
+        _editModel = new UpdateTodoItemDto
+        {
+            Title = item.Title,
+            Description = item.Description,
+            IsDone = item.IsDone
+        };
+
+        _editOpen = true;
+    }
+
+    private void CloseEdit()
+    {
+        _editOpen = false;
+        _editError = null;
+        _editId = 0;
+        _editModel = new UpdateTodoItemDto();
+    }
+
+    private async Task SaveEditAsync()
+    {
+        _editError = null;
+        _loading = true;
+
+        try
+        {
+            _editModel.Title = (_editModel.Title ?? "").Trim();
+
+            await Api.UpdateAsync(_editId, _editModel);
+            CloseEdit();
+            await LoadAsync();
+        }
+        catch
+        {
+            _editError = "Nie udało się zapisać zmian.";
+        }
+        finally
+        {
+            _loading = false;
+        }
+    }
+}

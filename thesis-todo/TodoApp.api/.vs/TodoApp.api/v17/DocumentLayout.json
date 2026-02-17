@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0886024-DB3A-488C-98F0-C562D2226385}|TodoApp.Application\\TodoApp.Application.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.application\\services\\todoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0886024-DB3A-488C-98F0-C562D2226385}|TodoApp.Application\\TodoApp.Application.csproj|solutionrelative:todoapp.application\\services\\todoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0886024-DB3A-488C-98F0-C562D2226385}|TodoApp.Application\\TodoApp.Application.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.application\\interfaces\\itodoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0886024-DB3A-488C-98F0-C562D2226385}|TodoApp.Application\\TodoApp.Application.csproj|solutionrelative:todoapp.application\\interfaces\\itodoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51D97CB-FAF3-41D6-9A48-9B68C653A330}|TodoApp.api\\TodoApp.api.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.api\\controllers\\todocontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51D97CB-FAF3-41D6-9A48-9B68C653A330}|TodoApp.api\\TodoApp.api.csproj|solutionrelative:todoapp.api\\controllers\\todocontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0886024-DB3A-488C-98F0-C562D2226385}|TodoApp.Application\\TodoApp.Application.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.application\\profiles\\todoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0886024-DB3A-488C-98F0-C562D2226385}|TodoApp.Application\\TodoApp.Application.csproj|solutionrelative:todoapp.application\\profiles\\todoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51D97CB-FAF3-41D6-9A48-9B68C653A330}|TodoApp.api\\TodoApp.api.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51D97CB-FAF3-41D6-9A48-9B68C653A330}|TodoApp.api\\TodoApp.api.csproj|solutionrelative:todoapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BAC70B-66AB-412E-B92B-653E6C490528}|TodoApp.Infrastructure\\TodoApp.Infrastructure.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.infrastructure\\repositories\\todorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BAC70B-66AB-412E-B92B-653E6C490528}|TodoApp.Infrastructure\\TodoApp.Infrastructure.csproj|solutionrelative:todoapp.infrastructure\\repositories\\todorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BAC70B-66AB-412E-B92B-653E6C490528}|TodoApp.Infrastructure\\TodoApp.Infrastructure.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BAC70B-66AB-412E-B92B-653E6C490528}|TodoApp.Infrastructure\\TodoApp.Infrastructure.csproj|solutionrelative:todoapp.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0886024-DB3A-488C-98F0-C562D2226385}|TodoApp.Application\\TodoApp.Application.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0886024-DB3A-488C-98F0-C562D2226385}|TodoApp.Application\\TodoApp.Application.csproj|solutionrelative:todoapp.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51D97CB-FAF3-41D6-9A48-9B68C653A330}|TodoApp.api\\TodoApp.api.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B51D97CB-FAF3-41D6-9A48-9B68C653A330}|TodoApp.api\\TodoApp.api.csproj|solutionrelative:todoapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51D97CB-FAF3-41D6-9A48-9B68C653A330}|TodoApp.api\\TodoApp.api.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B51D97CB-FAF3-41D6-9A48-9B68C653A330}|TodoApp.api\\TodoApp.api.csproj|solutionrelative:todoapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BAC70B-66AB-412E-B92B-653E6C490528}|TodoApp.Infrastructure\\TodoApp.Infrastructure.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.infrastructure\\migrations\\20251220161627_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BAC70B-66AB-412E-B92B-653E6C490528}|TodoApp.Infrastructure\\TodoApp.Infrastructure.csproj|solutionrelative:todoapp.infrastructure\\migrations\\20251220161627_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1BAC70B-66AB-412E-B92B-653E6C490528}|TodoApp.Infrastructure\\TodoApp.Infrastructure.csproj|c:\\users\\glebo\\source\\repos\\todoapp.api\\todoapp.infrastructure\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1BAC70B-66AB-412E-B92B-653E6C490528}|TodoApp.Infrastructure\\TodoApp.Infrastructure.csproj|solutionrelative:todoapp.infrastructure\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITodoService.cs",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Application\\Interfaces\\ITodoService.cs",
+              "RelativeDocumentMoniker": "TodoApp.Application\\Interfaces\\ITodoService.cs",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Application\\Interfaces\\ITodoService.cs",
+              "RelativeToolTip": "TodoApp.Application\\Interfaces\\ITodoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T17:07:20.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoProfile.cs",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Application\\Profiles\\TodoProfile.cs",
+              "RelativeDocumentMoniker": "TodoApp.Application\\Profiles\\TodoProfile.cs",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Application\\Profiles\\TodoProfile.cs",
+              "RelativeToolTip": "TodoApp.Application\\Profiles\\TodoProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T17:05:50.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodoContoller.cs",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.api\\Controllers\\TodoContoller.cs",
+              "RelativeDocumentMoniker": "TodoApp.api\\Controllers\\TodoContoller.cs",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.api\\Controllers\\TodoContoller.cs",
+              "RelativeToolTip": "TodoApp.api\\Controllers\\TodoContoller.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T16:42:13.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.api\\appsettings.json",
+              "RelativeDocumentMoniker": "TodoApp.api\\appsettings.json",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.api\\appsettings.json",
+              "RelativeToolTip": "TodoApp.api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-20T16:37:47.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TodoApp.api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TodoApp.api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-20T16:37:42.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.api\\Program.cs",
+              "RelativeDocumentMoniker": "TodoApp.api\\Program.cs",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.api\\Program.cs",
+              "RelativeToolTip": "TodoApp.api\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T16:37:39.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "TodoApp.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "TodoApp.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAEwBIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T16:33:21.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251220161627_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Infrastructure\\Migrations\\20251220161627_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TodoApp.Infrastructure\\Migrations\\20251220161627_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Infrastructure\\Migrations\\20251220161627_InitialCreate.cs",
+              "RelativeToolTip": "TodoApp.Infrastructure\\Migrations\\20251220161627_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T16:16:27.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "TodoApp.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "TodoApp.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T15:48:54.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodoService.cs",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Application\\Services\\TodoService.cs",
+              "RelativeDocumentMoniker": "TodoApp.Application\\Services\\TodoService.cs",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Application\\Services\\TodoService.cs",
+              "RelativeToolTip": "TodoApp.Application\\Services\\TodoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:18:04.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TodoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Infrastructure\\Repositories\\TodoRepository.cs",
+              "RelativeDocumentMoniker": "TodoApp.Infrastructure\\Repositories\\TodoRepository.cs",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Infrastructure\\Repositories\\TodoRepository.cs",
+              "RelativeToolTip": "TodoApp.Infrastructure\\Repositories\\TodoRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:25:27.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "TodoApp.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\glebo\\source\\repos\\TodoApp.api\\TodoApp.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "TodoApp.Infrastructure\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwA8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:58:30.997Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+﻿@using TodoApp.Blazor.Models
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <div class="d-flex align-items-center justify-content-between mb-2">
+            <h2 class="h5 mb-0">Lista zadań</h2>
+            @if (Loading)
+            {
+                <div class="spinner-border spinner-border-sm" role="status"></div>
+            }
+        </div>
+
+        @if (Items.Count == 0 && !Loading)
+        {
+            <div class="alert alert-info mb-0">Brak zadań. Dodaj pierwsze</div>
+        }
+        else
+        {
+            <div class="list-group">
+                @foreach (var item in Items)
+                {
+                    <div class="list-group-item d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center gap-2">
+                            <input class="form-check-input mt-0"
+                                   type="checkbox"
+                                   checked="@item.IsDone"
+                                   @onchange="() => OnToggle.InvokeAsync(item.Id)" />
+
+                            <div>
+                                <div class="@(item.IsDone ? "text-decoration-line-through text-muted" : "")">
+                                    @item.Title
+                                </div>
+                                @if (!string.IsNullOrWhiteSpace(item.Description))
+                                {
+                                    <div class="small text-muted">@item.Description</div>
+                                }
+                            </div>
+                        </div>
+                        <div class="btn-group btn-group-sm" role="group">
+                        <button class="btn btn-outline-primary btn-sm" @onclick="() => OnEdit.InvokeAsync(item)" disabled ="@Loading">
+                            Edytuj
+                        </button>
+
+                        <button class="btn btn-outline-danger btn-sm"
+                                @onclick="() => OnDelete.InvokeAsync(item.Id)"
+                                disabled="@Loading">
+                            Usuń
+                        </button>
+                        </div>
+                        </div>
+                    
+                }
+            </div>
+        }
+    </div>
+</div>
+
+@code {
+    [Parameter] public bool Loading { get; set; }
+    [Parameter,EditorRequired] public EventCallback<TodoItemDto> OnEdit { get; set; }
+
+    [Parameter, EditorRequired] public IReadOnlyList<TodoItemDto> Items { get; set; } = Array.Empty<TodoItemDto>();
+
+    [Parameter, EditorRequired] public EventCallback<int> OnToggle { get; set; }
+
+    [Parameter, EditorRequired] public EventCallback<int> OnDelete { get; set; }
+}

@@ -1,0 +1,15 @@
+﻿@using TodoApp.Blazor.Models
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <div class="d-flex flex-wrap gap-3 justify-content-between">
+            <span>Wszystkie: <b>@Items.Count</b></span>
+            <span>Zrobione: <b>@Items.Count(x => x.IsDone)</b></span>
+            <span>Do zrobienia: <b>@Items.Count(x => !x.IsDone)</b></span>
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<TodoItemDto> Items { get; set; } = Array.Empty<TodoItemDto>();
+}

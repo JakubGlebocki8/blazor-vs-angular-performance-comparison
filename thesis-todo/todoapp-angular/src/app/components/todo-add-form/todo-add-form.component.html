@@ -1,0 +1,25 @@
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h2 class="h5">Dodaj zadanie</h2>
+
+    <div *ngIf="error" class="alert alert-danger py-2">{{ error }}</div>
+
+    <div class="mb-2">
+      <label class="form-label">Tytuł</label>
+      <input class="form-control" [formControl]="form.controls.title" />
+      <div class="text-danger small" *ngIf="form.controls.title.touched && form.controls.title.invalid">
+        Tytuł jest wymagany (max 200 znaków).
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Opis (opcjonalnie)</label>
+      <textarea class="form-control" rows="3" [formControl]="form.controls.description"></textarea>
+      <div class="text-danger small" *ngIf="form.controls.description.touched && form.controls.description.invalid">
+        Opis max 1000 znaków.
+      </div>
+    </div>
+
+    <button class="btn btn-primary w-100" (click)="submit()" [disabled]="disabled">Dodaj</button>
+  </div>
+</div>
